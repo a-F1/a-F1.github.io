@@ -8,20 +8,20 @@ redirect_from:
 ---
 
 <div class="intro-container">
-  <p>🔹 I am <strong>Chongyu Fan (樊翀宇)</strong>, a second-year Ph.D. student in Computer Science at
+  <p>🔹 I am <strong>Chongyu Fan (樊翀宇)</strong>, a third-year Ph.D. student in Computer Science at
     <a href="https://msu.edu/">Michigan State University</a>, advised by Prof.
     <a href="https://lsjxjtu.github.io/">Sijia Liu</a>. I received my B.Eng. from
     <a href="https://english.hust.edu.cn/">Huazhong University of Science and Technology</a> in 2024.
   </p>
 
   <p>🔹 I am currently a Student Researcher at
-    <a href="https://seed.bytedance.com/en/">ByteDance Seed</a>, working on multimodal foundation models.
+    <a href="https://seed.bytedance.com/en/">ByteDance Seed</a>, working on reinforcement learning.
   </p>
 
   <p>🔹 My research interests include:</p>
   <ul>
     <li>Reinforcement learning for agents and foundation models</li>
-    <li>Efficient reasoning and test-time scaling</li>
+    <li>Efficient reasoning and reinforcement learning</li>
     <li>Machine unlearning and alignment</li>
   </ul>
 

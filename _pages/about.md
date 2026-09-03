@@ -21,7 +21,7 @@ redirect_from:
   <p>🔹 My research interests include:</p>
   <ul>
     <li>Reinforcement learning for agents and foundation models</li>
-    <li>Efficient reasoning and reinforcement learning</li>
+    <li>World models and action models</li>
     <li>Machine unlearning and alignment</li>
   </ul>
 

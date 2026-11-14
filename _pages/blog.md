@@ -107,7 +107,7 @@ author_profile: true
   <ul class="post-list">
   {% for post in site.posts %}
     <li class="post-list-item">
-      <a class="post-link" href="{{ post.url | relative_url }}">
+      <a class="post-link" href="{{ post.redirect_to | default: post.url | relative_url }}">
         <div class="post-meta">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
         </div>

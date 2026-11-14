@@ -1,0 +1,383 @@
+{
+  "clips": [
+    {
+      "benchmark": "libero",
+      "duration": 18.8,
+      "fps": 2.5,
+      "frames": 47,
+      "height": 256,
+      "id": "libero_long_moka_two",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "put both moka pots on the stove",
+      "protocol": {
+        "evaluation": "50 trials per task, 500 episodes per suite",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 8,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "suite": "libero_10",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_long_moka_two/gt_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_long_moka_two/gt_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_long_moka_two/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_long_moka_two/pred_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_long_moka_two/pred_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_long_moka_two/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/libero/libero_long_moka_two/rgb_observation.mp4",
+          "poster": "/assets/clips/libero/libero_long_moka_two/rgb_observation.webp",
+          "webm": "/assets/clips/libero/libero_long_moka_two/rgb_observation.webm"
+        }
+      },
+      "width": 256
+    },
+    {
+      "benchmark": "libero",
+      "duration": 9.2,
+      "fps": 2.5,
+      "frames": 23,
+      "height": 256,
+      "id": "libero_goal_drawer_bowl",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "open the top drawer and put the bowl inside",
+      "protocol": {
+        "evaluation": "50 trials per task, 500 episodes per suite",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 8,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "suite": "libero_goal",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.mp4",
+          "poster": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webp",
+          "webm": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webm"
+        }
+      },
+      "width": 256
+    },
+    {
+      "benchmark": "libero",
+      "duration": 6.4,
+      "fps": 2.5,
+      "frames": 16,
+      "height": 256,
+      "id": "libero_spatial_drawer_bowl",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "protocol": {
+        "evaluation": "50 trials per task, 500 episodes per suite",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 8,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "suite": "libero_spatial",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.mp4",
+          "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webp",
+          "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.mp4",
+          "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webp",
+          "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webm"
+        }
+      },
+      "width": 256
+    },
+    {
+      "benchmark": "robotwin",
+      "duration": 4.8,
+      "fps": 3.125,
+      "frames": 15,
+      "height": 240,
+      "id": "robotwin_stack_bowls_two_randomized",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Place the light blue bowl with darkened rim onto the light blue bowl with darkened rim to form a stack.",
+      "protocol": {
+        "condition": "randomized",
+        "evaluation": "100 trials per task and condition",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webp",
+          "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webm"
+        }
+      },
+      "width": 320
+    },
+    {
+      "benchmark": "robotwin",
+      "duration": 5.12,
+      "fps": 3.125,
+      "frames": 16,
+      "height": 240,
+      "id": "robotwin_handover_block_randomized",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Pass the red block to the right arm and set it down.",
+      "protocol": {
+        "condition": "randomized",
+        "evaluation": "100 trials per task and condition",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webp",
+          "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webm"
+        }
+      },
+      "width": 320
+    },
+    {
+      "benchmark": "robotwin",
+      "duration": 3.2,
+      "fps": 3.125,
+      "frames": 10,
+      "height": 240,
+      "id": "robotwin_open_microwave_clean",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "protocol": {
+        "condition": "clean",
+        "evaluation": "100 trials per task and condition",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.webp",
+          "webm": "/assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.mp4",
+          "poster": "/assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.webp",
+          "webm": "/assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.webm"
+        }
+      },
+      "width": 320
+    },
+    {
+      "benchmark": "real_robot",
+      "duration": 47.0,
+      "fps": 5.0,
+      "frames": 235,
+      "height": 360,
+      "id": "real_open_trial095_L",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Open the top drawer, put the red eraser inside, and close the drawer.",
+      "protocol": {
+        "evidence": "qualitative representative successful rollout",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "predictionCheckpoint": "paper multi-task step-30k checkpoint",
+        "predictionConditioning": "synchronized 8-D state from the same rollout",
+        "predictionSolver": "synchronous_jacobi_euler, 10 steps",
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/real_robot/real_open_trial095_L/rgb_observation.mp4",
+          "poster": "/assets/clips/real_robot/real_open_trial095_L/rgb_observation.webp",
+          "webm": "/assets/clips/real_robot/real_open_trial095_L/rgb_observation.webm"
+        }
+      },
+      "width": 640
+    },
+    {
+      "benchmark": "real_robot",
+      "duration": 17.6,
+      "fps": 5.0,
+      "frames": 88,
+      "height": 360,
+      "id": "real_put_trial043_R",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Put the cucumber on the plate.",
+      "protocol": {
+        "evidence": "qualitative representative successful rollout",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "predictionCheckpoint": "paper multi-task step-30k checkpoint",
+        "predictionConditioning": "synchronized 8-D state from the same rollout",
+        "predictionSolver": "synchronous_jacobi_euler, 10 steps",
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.mp4",
+          "poster": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.webp",
+          "webm": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.webm"
+        }
+      },
+      "width": 640
+    },
+    {
+      "benchmark": "real_robot",
+      "duration": 47.0,
+      "fps": 5.0,
+      "frames": 235,
+      "height": 360,
+      "id": "real_stack_trial007_R",
+      "missingStreams": [],
+      "predictionAvailable": true,
+      "prompt": "Stack the three blocks into a tower.",
+      "protocol": {
+        "evidence": "qualitative representative successful rollout",
+        "featureSpace": "frozen DINOv3 ViT-B/16",
+        "horizonSteps": 32,
+        "predictionCheckpoint": "paper multi-task step-30k checkpoint",
+        "predictionConditioning": "synchronized 8-D state from the same rollout",
+        "predictionSolver": "synchronous_jacobi_euler, 10 steps",
+        "residual": "E(o[t+H]) - E(o[t])",
+        "tokenGrid": [
+          8,
+          8
+        ]
+      },
+      "status": "complete",
+      "streams": {
+        "gt_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.webm"
+        },
+        "pred_residual_projected": {
+          "mp4": "/assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.mp4",
+          "poster": "/assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.webp",
+          "webm": "/assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.webm"
+        },
+        "rgb_observation": {
+          "mp4": "/assets/clips/real_robot/real_stack_trial007_R/rgb_observation.mp4",
+          "poster": "/assets/clips/real_robot/real_stack_trial007_R/rgb_observation.webp",
+          "webm": "/assets/clips/real_robot/real_stack_trial007_R/rgb_observation.webm"
+        }
+      },
+      "width": 640
+    }
+  ],
+  "privatePreview": true,
+  "schemaVersion": "reswam-private-web-assets-v1",
+  "sourceManifestSha256": "6cc6f48bf1262f0e5b3c93d48d144c069f269432e31c0284c5a19bb6f7f073cf",
+  "sourceStatus": "complete"
+}

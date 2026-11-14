@@ -1,0 +1,43 @@
+{
+  "benchmark": "real_robot",
+  "duration": 17.6,
+  "fps": 5.0,
+  "frames": 88,
+  "height": 360,
+  "id": "real_put_trial043_R",
+  "missingStreams": [],
+  "predictionAvailable": true,
+  "prompt": "Put the cucumber on the plate.",
+  "protocol": {
+    "evidence": "qualitative representative successful rollout",
+    "featureSpace": "frozen DINOv3 ViT-B/16",
+    "horizonSteps": 32,
+    "predictionCheckpoint": "paper multi-task step-30k checkpoint",
+    "predictionConditioning": "synchronized 8-D state from the same rollout",
+    "predictionSolver": "synchronous_jacobi_euler, 10 steps",
+    "residual": "E(o[t+H]) - E(o[t])",
+    "tokenGrid": [
+      8,
+      8
+    ]
+  },
+  "status": "complete",
+  "streams": {
+    "gt_residual_projected": {
+      "mp4": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.mp4",
+      "poster": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webp",
+      "webm": "/assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webm"
+    },
+    "pred_residual_projected": {
+      "mp4": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.mp4",
+      "poster": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webp",
+      "webm": "/assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webm"
+    },
+    "rgb_observation": {
+      "mp4": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.mp4",
+      "poster": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.webp",
+      "webm": "/assets/clips/real_robot/real_put_trial043_R/rgb_observation.webm"
+    }
+  },
+  "width": 640
+}

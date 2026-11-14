@@ -1,0 +1,41 @@
+{
+  "benchmark": "libero",
+  "duration": 9.2,
+  "fps": 2.5,
+  "frames": 23,
+  "height": 256,
+  "id": "libero_goal_drawer_bowl",
+  "missingStreams": [],
+  "predictionAvailable": true,
+  "prompt": "open the top drawer and put the bowl inside",
+  "protocol": {
+    "evaluation": "50 trials per task, 500 episodes per suite",
+    "featureSpace": "frozen DINOv3 ViT-B/16",
+    "horizonSteps": 8,
+    "residual": "E(o[t+H]) - E(o[t])",
+    "suite": "libero_goal",
+    "tokenGrid": [
+      8,
+      8
+    ]
+  },
+  "status": "complete",
+  "streams": {
+    "gt_residual_projected": {
+      "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.mp4",
+      "poster": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webp",
+      "webm": "/assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webm"
+    },
+    "pred_residual_projected": {
+      "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.mp4",
+      "poster": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webp",
+      "webm": "/assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webm"
+    },
+    "rgb_observation": {
+      "mp4": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.mp4",
+      "poster": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webp",
+      "webm": "/assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webm"
+    }
+  },
+  "width": 256
+}

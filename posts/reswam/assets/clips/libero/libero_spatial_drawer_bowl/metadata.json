@@ -1,0 +1,41 @@
+{
+  "benchmark": "libero",
+  "duration": 6.4,
+  "fps": 2.5,
+  "frames": 16,
+  "height": 256,
+  "id": "libero_spatial_drawer_bowl",
+  "missingStreams": [],
+  "predictionAvailable": true,
+  "prompt": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+  "protocol": {
+    "evaluation": "50 trials per task, 500 episodes per suite",
+    "featureSpace": "frozen DINOv3 ViT-B/16",
+    "horizonSteps": 8,
+    "residual": "E(o[t+H]) - E(o[t])",
+    "suite": "libero_spatial",
+    "tokenGrid": [
+      8,
+      8
+    ]
+  },
+  "status": "complete",
+  "streams": {
+    "gt_residual_projected": {
+      "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.mp4",
+      "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webp",
+      "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webm"
+    },
+    "pred_residual_projected": {
+      "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.mp4",
+      "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webp",
+      "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webm"
+    },
+    "rgb_observation": {
+      "mp4": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.mp4",
+      "poster": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webp",
+      "webm": "/assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webm"
+    }
+  },
+  "width": 256
+}

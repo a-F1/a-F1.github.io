@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "cpuOnly": true,
+  "privatePreview": true,
+  "schemaVersion": "reswam-opening-fullscreen-v1",
+  "sourceManifestSha256": "8193a254f0b570a9a4f85506120846e39158a441d94eeb59b4073875eb8851c0",
+  "uniqueClips": 40,
+  "video": {
+    "contentBounds": [
+      8,
+      36,
+      1912,
+      1044
+    ],
+    "contentHeight": 1008,
+    "contentWidth": 1904,
+    "duration": 10.0,
+    "fps": 10.0,
+    "frames": 100,
+    "height": 1080,
+    "padding": {
+      "bottom": 36,
+      "left": 8,
+      "right": 8,
+      "top": 36
+    },
+    "sampleAspectRatio": "1:1",
+    "sha256": {
+      "mp4": "e3bed013e7fcbc4b119ba679b6f0ca5fc5388c3ea35fa2c2eff251db607b73c7",
+      "poster": "98544b1b148d5780ec67e74fde33eba017e2fdc8b0dcae382415a097da440ef5",
+      "webm": "e04e6b0b429c87208e0f4afe5f739cb242526620676d7dae2925dc9f441eafb8"
+    },
+    "sources": {
+      "mp4": "/assets/opening/opening_fullscreen_gt_projected.mp4",
+      "poster": "/assets/opening/opening_fullscreen_gt_projected_poster.webp",
+      "webm": "/assets/opening/opening_fullscreen_gt_projected.webm"
+    },
+    "width": 1920
+  }
+}

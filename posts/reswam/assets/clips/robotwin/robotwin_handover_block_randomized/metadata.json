@@ -1,0 +1,41 @@
+{
+  "benchmark": "robotwin",
+  "duration": 5.12,
+  "fps": 3.125,
+  "frames": 16,
+  "height": 240,
+  "id": "robotwin_handover_block_randomized",
+  "missingStreams": [],
+  "predictionAvailable": true,
+  "prompt": "Pass the red block to the right arm and set it down.",
+  "protocol": {
+    "condition": "randomized",
+    "evaluation": "100 trials per task and condition",
+    "featureSpace": "frozen DINOv3 ViT-B/16",
+    "horizonSteps": 32,
+    "residual": "E(o[t+H]) - E(o[t])",
+    "tokenGrid": [
+      8,
+      8
+    ]
+  },
+  "status": "complete",
+  "streams": {
+    "gt_residual_projected": {
+      "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webp",
+      "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webm"
+    },
+    "pred_residual_projected": {
+      "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webp",
+      "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webm"
+    },
+    "rgb_observation": {
+      "mp4": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webp",
+      "webm": "/assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webm"
+    }
+  },
+  "width": 320
+}

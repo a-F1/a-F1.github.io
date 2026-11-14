@@ -1,0 +1,41 @@
+{
+  "benchmark": "robotwin",
+  "duration": 4.8,
+  "fps": 3.125,
+  "frames": 15,
+  "height": 240,
+  "id": "robotwin_stack_bowls_two_randomized",
+  "missingStreams": [],
+  "predictionAvailable": true,
+  "prompt": "Place the light blue bowl with darkened rim onto the light blue bowl with darkened rim to form a stack.",
+  "protocol": {
+    "condition": "randomized",
+    "evaluation": "100 trials per task and condition",
+    "featureSpace": "frozen DINOv3 ViT-B/16",
+    "horizonSteps": 32,
+    "residual": "E(o[t+H]) - E(o[t])",
+    "tokenGrid": [
+      8,
+      8
+    ]
+  },
+  "status": "complete",
+  "streams": {
+    "gt_residual_projected": {
+      "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webp",
+      "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webm"
+    },
+    "pred_residual_projected": {
+      "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webp",
+      "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webm"
+    },
+    "rgb_observation": {
+      "mp4": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.mp4",
+      "poster": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webp",
+      "webm": "/assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webm"
+    }
+  },
+  "width": 320
+}

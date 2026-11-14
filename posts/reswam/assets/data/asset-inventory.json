@@ -1,0 +1,572 @@
+[
+  {
+    "bytes": 78917,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.mp4",
+    "sha256": "4951a052f454dce29d8a3c39970f7ec1ffd04b93d8cd876450aed07902d20443"
+  },
+  {
+    "bytes": 82528,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webm",
+    "sha256": "ecbe1dc831afd52380346edc78e5b7ea6628974115cc7f90f46a7e25aa68c051"
+  },
+  {
+    "bytes": 6280,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/gt_residual_projected.webp",
+    "sha256": "3d40a00b3a3ec922947b2b550552fa8ca8eabdcc60de9cc694add1b343d90992"
+  },
+  {
+    "bytes": 1461,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/metadata.json",
+    "sha256": "b7b882e130508ddc82f2669f2b21ac20af0938eea21f19cf56ce194810c77118"
+  },
+  {
+    "bytes": 88219,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.mp4",
+    "sha256": "ea3c2516682f9dd9323b67659e5395abb26f99ba28525c66e368aea333dae01b"
+  },
+  {
+    "bytes": 86408,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webm",
+    "sha256": "647eae4625439f9cd27ae581bbe899f20231769c09b31677c9fcde44bbe90b2a"
+  },
+  {
+    "bytes": 6538,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/pred_residual_projected.webp",
+    "sha256": "109ef58e4f31b0bd82824f1d70c9484a9831361b55984336e85b4d923e1c3308"
+  },
+  {
+    "bytes": 91145,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.mp4",
+    "sha256": "34c6835985d9160b805f79797b6a926c3e96d920e9ed48bb070dc99b66d1d2ac"
+  },
+  {
+    "bytes": 138339,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webm",
+    "sha256": "8f79193ec90e76d68a56dc9f6c9d5c5a8b9a802dfe41f8239b6109f2dee08732"
+  },
+  {
+    "bytes": 9292,
+    "path": "assets/clips/libero/libero_goal_drawer_bowl/rgb_observation.webp",
+    "sha256": "d07383fceacaa3332d963a61d469cab876a60de0b5908a3d004cb0ff1ee535d6"
+  },
+  {
+    "bytes": 173279,
+    "path": "assets/clips/libero/libero_long_moka_two/gt_residual_projected.mp4",
+    "sha256": "015ac1c71e7cf477d2cea8b3bd172eac6459f191a2b3b79fe9863ce70ef36a35"
+  },
+  {
+    "bytes": 201824,
+    "path": "assets/clips/libero/libero_long_moka_two/gt_residual_projected.webm",
+    "sha256": "c2734c21444bb638292d0a227ffd28e85842b50132c3794f21c07ce73adabd54"
+  },
+  {
+    "bytes": 6146,
+    "path": "assets/clips/libero/libero_long_moka_two/gt_residual_projected.webp",
+    "sha256": "fea5be807b747e4bff8ba00455c934edbe7162baf4913e3dada24b72f89576f6"
+  },
+  {
+    "bytes": 1418,
+    "path": "assets/clips/libero/libero_long_moka_two/metadata.json",
+    "sha256": "282bb7f67c4780121556993ebb1cd8807d378659625a9f91e9cfcfea26bbde70"
+  },
+  {
+    "bytes": 184672,
+    "path": "assets/clips/libero/libero_long_moka_two/pred_residual_projected.mp4",
+    "sha256": "2cf80a25389a36e2e64541fb89287b6794b189a933c3444f6b537a38eab8f035"
+  },
+  {
+    "bytes": 203418,
+    "path": "assets/clips/libero/libero_long_moka_two/pred_residual_projected.webm",
+    "sha256": "7b38f69dc7af30dd41bf9d6c916edb8440d59e013647f73438c4b7d9045c432f"
+  },
+  {
+    "bytes": 6342,
+    "path": "assets/clips/libero/libero_long_moka_two/pred_residual_projected.webp",
+    "sha256": "c61695cc9e9c83b22d2d08b8bd73cd689c29b19ad2edaef297bf96809c361161"
+  },
+  {
+    "bytes": 194735,
+    "path": "assets/clips/libero/libero_long_moka_two/rgb_observation.mp4",
+    "sha256": "dde1330e941e532329ffea80fec19494b9b7901a1522693ba881f7ba8bdc8192"
+  },
+  {
+    "bytes": 339923,
+    "path": "assets/clips/libero/libero_long_moka_two/rgb_observation.webm",
+    "sha256": "a9e9fc1a654fc40da3980add745c4103c49ea1acdadc9d81da98a7867992e112"
+  },
+  {
+    "bytes": 11512,
+    "path": "assets/clips/libero/libero_long_moka_two/rgb_observation.webp",
+    "sha256": "5358ae0a143ffe4d214305fbffdb78e9b5e9103526a91e87b4ba3f51176b53b4"
+  },
+  {
+    "bytes": 58423,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.mp4",
+    "sha256": "a64973604f5e706957f02c71c4c48e878efe29b478ad93ea7b72cc9b0c112d15"
+  },
+  {
+    "bytes": 64004,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webm",
+    "sha256": "668bc1cd67bda2540975c5697898a8b932207c19aefd535e120569abc449ee63"
+  },
+  {
+    "bytes": 6016,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/gt_residual_projected.webp",
+    "sha256": "0ba1accbbf91f8f0f2657beea2f165933d65ff9f613588ae852d54c921d89396"
+  },
+  {
+    "bytes": 1539,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/metadata.json",
+    "sha256": "97b6cfe50ebfb32941199f764579bf072ad7decfd79b553ca91e237a4e2f27db"
+  },
+  {
+    "bytes": 64422,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.mp4",
+    "sha256": "a98a5233fae237cc8fa5952395f137ba5b9424b5247bfedd266bfefb3dd2f8dd"
+  },
+  {
+    "bytes": 65737,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webm",
+    "sha256": "c4a1339d01506737c501dc0ffdecc29370aa4e58d5feef92f8d058d8eec674e3"
+  },
+  {
+    "bytes": 6618,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/pred_residual_projected.webp",
+    "sha256": "c88d8aaaac5a8014792ae79e115b3424ee877982a36a9f71067b767622d42a8c"
+  },
+  {
+    "bytes": 69007,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.mp4",
+    "sha256": "2f4f7640131f6e4c6b57c0c901dae2c02cb727421c38c3d00a603c528a4dddc0"
+  },
+  {
+    "bytes": 116098,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webm",
+    "sha256": "f1525b60b770ed794497b1613116c1394980c5e712f82e58f6f09ce6f289d696"
+  },
+  {
+    "bytes": 8776,
+    "path": "assets/clips/libero/libero_spatial_drawer_bowl/rgb_observation.webp",
+    "sha256": "92401c9d89e671d9f18dabdb0757d2afeeae30b0fefcd6a7da5f2437c612ea21"
+  },
+  {
+    "bytes": 1269412,
+    "path": "assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.mp4",
+    "sha256": "0a8343863ea39f8914b4788dc92870121f7901039d8fa795281bf7e89f67f09c"
+  },
+  {
+    "bytes": 1035290,
+    "path": "assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.webm",
+    "sha256": "e1241bf518e6a1559091a23d3eed154394ac7fa4937c2ec48aa417aec3a5285e"
+  },
+  {
+    "bytes": 14442,
+    "path": "assets/clips/real_robot/real_open_trial095_L/gt_residual_projected.webp",
+    "sha256": "0877bc5cac9c9e4d53d250cdea2a0efc3ab87e06e7978ef420357620ab5bf8f6"
+  },
+  {
+    "bytes": 1681,
+    "path": "assets/clips/real_robot/real_open_trial095_L/metadata.json",
+    "sha256": "8bec31bb8ecbd5a0f25fc662ba3c7540c8ea409c0544a475f3de9e49a71d2f11"
+  },
+  {
+    "bytes": 1234984,
+    "path": "assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.mp4",
+    "sha256": "ae82ef9f58a9b6d31f1678aedb3d9816cd32dc587de7da779ddcf0b3fada3468"
+  },
+  {
+    "bytes": 1069923,
+    "path": "assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.webm",
+    "sha256": "59634bdee60d8b3aa2d2566e9daa6a9ad6351d4465ebf98e58614e76e491f088"
+  },
+  {
+    "bytes": 14076,
+    "path": "assets/clips/real_robot/real_open_trial095_L/pred_residual_projected.webp",
+    "sha256": "56d325217cd71591470ad3184a86b31685a2c31828f978cd8497578b5483b29f"
+  },
+  {
+    "bytes": 1425768,
+    "path": "assets/clips/real_robot/real_open_trial095_L/rgb_observation.mp4",
+    "sha256": "c3b37542968f3263169686374f6ac19dff19a1d01cd712ae7bf716efa893e23b"
+  },
+  {
+    "bytes": 1736126,
+    "path": "assets/clips/real_robot/real_open_trial095_L/rgb_observation.webm",
+    "sha256": "d6addd033926f3250c626b88edd35a850c5441dc47e3f6839ab2ee87db483747"
+  },
+  {
+    "bytes": 22956,
+    "path": "assets/clips/real_robot/real_open_trial095_L/rgb_observation.webp",
+    "sha256": "4b021eb1a41580fa10390321bec3e1abe89ee92899dcd3efe597a991d2b1a920"
+  },
+  {
+    "bytes": 557588,
+    "path": "assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.mp4",
+    "sha256": "a324a79116299a8a21b9815c4ae33920ddc1567987d15aa4aa2b42519d16dc91"
+  },
+  {
+    "bytes": 496986,
+    "path": "assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webm",
+    "sha256": "ba31b21db81040c025200d277f07d369ade43465ba5047e93881cd8363e6173c"
+  },
+  {
+    "bytes": 17926,
+    "path": "assets/clips/real_robot/real_put_trial043_R/gt_residual_projected.webp",
+    "sha256": "b778f656c6befd4860da8392670b899e8c723b58105754e53b9431f4dd6b4656"
+  },
+  {
+    "bytes": 1631,
+    "path": "assets/clips/real_robot/real_put_trial043_R/metadata.json",
+    "sha256": "fe2cf9c77d7a9b5ce5c6b2f8e5428507736902942f61e5cd8f6e326631879554"
+  },
+  {
+    "bytes": 510219,
+    "path": "assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.mp4",
+    "sha256": "94b4e3c0fa961fe8e900ff4490aa5cd807cdc957a3a7e93303f9d02221a38bd2"
+  },
+  {
+    "bytes": 492927,
+    "path": "assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webm",
+    "sha256": "ad950f02ab8fd99a1b6a5355607ef59aed50b9ef21092b25e630e490c23df2d2"
+  },
+  {
+    "bytes": 18002,
+    "path": "assets/clips/real_robot/real_put_trial043_R/pred_residual_projected.webp",
+    "sha256": "3f3bef8e74dcc32f9f93d501e1314b16fa828eafd5b4735c7b3eac51130494b5"
+  },
+  {
+    "bytes": 647424,
+    "path": "assets/clips/real_robot/real_put_trial043_R/rgb_observation.mp4",
+    "sha256": "5003412980c348f40fc47a7b59d32fd4beb428d2f5c1d761da7f80e43e4838dc"
+  },
+  {
+    "bytes": 898077,
+    "path": "assets/clips/real_robot/real_put_trial043_R/rgb_observation.webm",
+    "sha256": "3cc02dd9740cb1aa38f0e9ebfb6116fa8c81a766408c7961fa78f87b714ae3ce"
+  },
+  {
+    "bytes": 32064,
+    "path": "assets/clips/real_robot/real_put_trial043_R/rgb_observation.webp",
+    "sha256": "7a2c29610217210ea21c89912ccf7c8105f02f0705870f542fa23a7ce0ef544e"
+  },
+  {
+    "bytes": 1293236,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.mp4",
+    "sha256": "db01d647c6507d563dc863a5b6092538fe080ea580fcc9e3f44246ed5b98c7bf"
+  },
+  {
+    "bytes": 1059434,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.webm",
+    "sha256": "b773a6453d96247d91aee808c019346d75e8b65654e8286623d77ee29c26fe31"
+  },
+  {
+    "bytes": 15384,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/gt_residual_projected.webp",
+    "sha256": "e93dffaab03c4b07a952e26c078edcb9334631b8207330bceb015280e121ade5"
+  },
+  {
+    "bytes": 1658,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/metadata.json",
+    "sha256": "58aa487c5cf16d059f0a084dd742b717152b65dc1c50bca8e99156c34c9a50d5"
+  },
+  {
+    "bytes": 1156042,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.mp4",
+    "sha256": "ff8b7e1cf641126d282362207eb9023a05fda0a507e159032fca8205341cc377"
+  },
+  {
+    "bytes": 1010835,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.webm",
+    "sha256": "878655ca1dfb652afd87376bcfbd192cd325dd710dd7b78ba54d08461ea9b1a3"
+  },
+  {
+    "bytes": 16644,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/pred_residual_projected.webp",
+    "sha256": "594375bd44c536827d328feb050aa6b7c973d1e8ca69fe96869914343b0f2f15"
+  },
+  {
+    "bytes": 1496022,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/rgb_observation.mp4",
+    "sha256": "85b5fd8a2886168b73411b2057181252154b4647812e3dfd74a322a4011c935e"
+  },
+  {
+    "bytes": 1860046,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/rgb_observation.webm",
+    "sha256": "55d1eab72f77ce0eaaacf92e5e3099941fced3718a74f91996288a70a6105e26"
+  },
+  {
+    "bytes": 23784,
+    "path": "assets/clips/real_robot/real_stack_trial007_R/rgb_observation.webp",
+    "sha256": "fe18ba41c04ad169305ab01052603c8be10aed0b5b0377845d3468d06c846402"
+  },
+  {
+    "bytes": 70539,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.mp4",
+    "sha256": "295ece30e5c1eeca3bb3510638b63e2819b6305dcfe5cc0fa62ee70033b23039"
+  },
+  {
+    "bytes": 65522,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webm",
+    "sha256": "a5369fe89c6708e47619034121db82a96ff2d2488a94d46cbb4efdb0aa78eee8"
+  },
+  {
+    "bytes": 9412,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/gt_residual_projected.webp",
+    "sha256": "224f82312ae412103b122a81a88f4ce44eeee84040e5a86f72c48c4e78dd34eb"
+  },
+  {
+    "bytes": 1598,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/metadata.json",
+    "sha256": "17473feb488484388506f279b7c0f05c03058ec819a9e038508c1c94ea277784"
+  },
+  {
+    "bytes": 66900,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.mp4",
+    "sha256": "35032182dd8af7df47a929b1bfccec342bdbbbb5863b31906fac7f08296ee1a2"
+  },
+  {
+    "bytes": 64137,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webm",
+    "sha256": "4ff7d015192bb3a54c8c685a70ed62e67867575d29775c0fef33f3e2fc0adc78"
+  },
+  {
+    "bytes": 9422,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/pred_residual_projected.webp",
+    "sha256": "0eb3fe4134350b0f0c416a6d8a7d2f4e5ffca5df4cac247e932c90cdf0f83869"
+  },
+  {
+    "bytes": 92708,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.mp4",
+    "sha256": "9673fbd1fe8482e76caf678ef61f64d0fedff77d1bdb1649cb79d888081ad13e"
+  },
+  {
+    "bytes": 126479,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webm",
+    "sha256": "09b6436f03776aca7d7340d9520cea8cf5c14286134c15d3cda94e1a862b626c"
+  },
+  {
+    "bytes": 16882,
+    "path": "assets/clips/robotwin/robotwin_handover_block_randomized/rgb_observation.webp",
+    "sha256": "0f67af24eb70a6a6055493e5e33462c147eccd711c2b55854429ad542d4d928d"
+  },
+  {
+    "bytes": 42505,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.mp4",
+    "sha256": "1cca046d05ba6a5b8c32b12d8dd011651ebd882fadfca02c7775cf47d21f5ebd"
+  },
+  {
+    "bytes": 38508,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.webm",
+    "sha256": "cd504cf22221943d5d2273b25d098106867d58f70d19e5cbe10a3bf5894b372d"
+  },
+  {
+    "bytes": 5738,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/gt_residual_projected.webp",
+    "sha256": "fb9aae54b90e75b1a396e3183d5fa1d2225004b75c1eb70249d752b5731ca593"
+  },
+  {
+    "bytes": 1569,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/metadata.json",
+    "sha256": "4f7197912cea1ecb832db0cafc329751da0cd549cd90e2f3540c5b005e2e1512"
+  },
+  {
+    "bytes": 39536,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.mp4",
+    "sha256": "d1e44a4d72c1e5b45c238581efcc8de1fd9cbebd442950a6b7c0e0a4eaf2b75c"
+  },
+  {
+    "bytes": 37450,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.webm",
+    "sha256": "81bd25b5512212e5dd4aaf204f180fe2aa4ac3ffd50cfec0c4665f6502b96fa8"
+  },
+  {
+    "bytes": 5314,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/pred_residual_projected.webp",
+    "sha256": "14774dc3b2d05ffa766307ce98e5b27afa4d7c8efe99274ad088a1c5ca7cf083"
+  },
+  {
+    "bytes": 44723,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.mp4",
+    "sha256": "9f84f89d8fc56f40dae07ce68892f1dc16629bd884b1170cc3ca55b0d4917b21"
+  },
+  {
+    "bytes": 61910,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.webm",
+    "sha256": "609e0f117fb182d7d15b306ce7cbda40ccf8b9a6addd937f72f379ca01d12c15"
+  },
+  {
+    "bytes": 7046,
+    "path": "assets/clips/robotwin/robotwin_open_microwave_clean/rgb_observation.webp",
+    "sha256": "060784c31798312d20c93329feae41ac55670e53cdeb78b817771cbf3f1a0634"
+  },
+  {
+    "bytes": 45245,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.mp4",
+    "sha256": "29f281515cc5c810bb63d7a843ee02b54f5b1b89a236d526dcdda54f8bb91063"
+  },
+  {
+    "bytes": 33830,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webm",
+    "sha256": "96f9e6950c29270c765bbd8a7333a4aa339c8e97b26cc94957c6769f41352d50"
+  },
+  {
+    "bytes": 5132,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/gt_residual_projected.webp",
+    "sha256": "464a4c350d296fec685836e726c4c24bcf5a9fa4cfce07ac8d41df482a8b8223"
+  },
+  {
+    "bytes": 1658,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/metadata.json",
+    "sha256": "a02e63612754c909d19059c560cb23d0724256c75d7a4467597c7e8c48fac8c1"
+  },
+  {
+    "bytes": 43498,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.mp4",
+    "sha256": "23a71d803717131fe3822cb1a470644e47fb28de0c500b9d062c5d3d40993c06"
+  },
+  {
+    "bytes": 32079,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webm",
+    "sha256": "d3eff9e18de0276731c0abee188989afa5d5ae6df01ffaeb63113e21d2198ba4"
+  },
+  {
+    "bytes": 5968,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/pred_residual_projected.webp",
+    "sha256": "b1700f23e37aa8c58cca39a27a85b508e88f45bba168f81bbc273cf9c432ec22"
+  },
+  {
+    "bytes": 59443,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.mp4",
+    "sha256": "ff0b98fbe0dbbd4321a5189f12706247d73bd1597e1a459f6eb6d8db14dc15fc"
+  },
+  {
+    "bytes": 60009,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webm",
+    "sha256": "800794ff394e4af8362a19a735109ddcfe3a1a25129dc433b0a6283120e53739"
+  },
+  {
+    "bytes": 7966,
+    "path": "assets/clips/robotwin/robotwin_stack_bowls_two_randomized/rgb_observation.webp",
+    "sha256": "edea8e2dbc20da24a666e95dd7c6e6a0f4ec9620545641854144a25e18293d00"
+  },
+  {
+    "bytes": 15943,
+    "path": "assets/data/clips.json",
+    "sha256": "55cd0288da4a238051ccd4779134289690c4b636e1263ab895ccd56fd6040bcb"
+  },
+  {
+    "bytes": 3711,
+    "path": "assets/data/exports.json",
+    "sha256": "171002966b3fb0384cfb2c897ef53273239572b46c3f75dafad39ff5285cd2f8"
+  },
+  {
+    "bytes": 861999,
+    "path": "assets/figures/teaser-concept.svg",
+    "sha256": "6d2b527fd0ff485bd1ae2120c4a04f0a85f18804b0ef6ac771db163ad1e919d2"
+  },
+  {
+    "bytes": 862001,
+    "path": "assets/figures/teaser-results.svg",
+    "sha256": "7483e4df1dcd3fb484b97b594e5b6c4b53a08f70dc2d083d8f40a3a09c190077"
+  },
+  {
+    "bytes": 32373,
+    "path": "assets/figures/vis16_libero_cur.jpg",
+    "sha256": "bc3629b1db34d186618eba3b1dbd13d055392c00ce9ef3c4045c7cd02b07c0f6"
+  },
+  {
+    "bytes": 31818,
+    "path": "assets/figures/vis16_libero_fut.jpg",
+    "sha256": "47dd28ba8eb460d0476fb9187d7a0afcd991148eb79147108d9e045ddedb8983"
+  },
+  {
+    "bytes": 30882,
+    "path": "assets/figures/vis16_libero_heat.jpg",
+    "sha256": "45a4b9baa3a1d808af6888363795aec176ab182150da3fe682c209a86eb94b24"
+  },
+  {
+    "bytes": 28911,
+    "path": "assets/figures/vis16_libero_pca.jpg",
+    "sha256": "9b78bab83a53b9b9d49fccd08a4a1df1f69275915dc558458cd86f2e0400e371"
+  },
+  {
+    "bytes": 24486,
+    "path": "assets/figures/vis16_robotwin_cur.jpg",
+    "sha256": "e45b4ba790141276499f15c5cc5c456906971b31359fed6f76a5ce7b34e634fb"
+  },
+  {
+    "bytes": 27617,
+    "path": "assets/figures/vis16_robotwin_fut.jpg",
+    "sha256": "c5eff0240beaf679c110df0df038d1e15c88e2cd55738848e404ec0e3353048d"
+  },
+  {
+    "bytes": 28610,
+    "path": "assets/figures/vis16_robotwin_heat.jpg",
+    "sha256": "f5e6c9a5243a90e69d6290788869632632e0edbd832b31d8b29d9405dd516990"
+  },
+  {
+    "bytes": 29740,
+    "path": "assets/figures/vis16_robotwin_pca.jpg",
+    "sha256": "ceb91d803fc31c1dfccea484477403cdf130a00793ec86010cd9bf05656ce7c2"
+  },
+  {
+    "bytes": 498518,
+    "path": "assets/og/reswam-og.png",
+    "sha256": "3a887ba4d770726484cbb69b11977fd0b6358d54b7445395e9945fe8c452e8b4"
+  },
+  {
+    "bytes": 1068477,
+    "path": "assets/opening/opening_fullscreen_gt_projected.mp4",
+    "sha256": "e3bed013e7fcbc4b119ba679b6f0ca5fc5388c3ea35fa2c2eff251db607b73c7"
+  },
+  {
+    "bytes": 2602597,
+    "path": "assets/opening/opening_fullscreen_gt_projected.webm",
+    "sha256": "e04e6b0b429c87208e0f4afe5f739cb242526620676d7dae2925dc9f441eafb8"
+  },
+  {
+    "bytes": 205672,
+    "path": "assets/opening/opening_fullscreen_gt_projected_poster.webp",
+    "sha256": "98544b1b148d5780ec67e74fde33eba017e2fdc8b0dcae382415a097da440ef5"
+  },
+  {
+    "bytes": 1109,
+    "path": "assets/opening/opening_fullscreen_manifest.json",
+    "sha256": "0f9ce27a0932ca6d0334bf706b532fa33f8b70ecdb44e4781c7478350a19e34d"
+  },
+  {
+    "bytes": 364483,
+    "path": "assets/paper/ablation.svg",
+    "sha256": "35a4f4f441e9bfd33192230eda4763b1ee7e16a7f41e483dbabbc87c0707f84a"
+  },
+  {
+    "bytes": 115833,
+    "path": "assets/paper/method.svg",
+    "sha256": "ba0f777c48b3c837b9ffbe347fac8b34fc14f7bb4fd4c0aa46e3fe7fee253a98"
+  },
+  {
+    "bytes": 1556046,
+    "path": "assets/paper/rank.svg",
+    "sha256": "902af4a43792bf27bd8f99d2df60247ba89f9b272c1782f3f9398f84d6215ee4"
+  },
+  {
+    "bytes": 2484828,
+    "path": "assets/paper/real-rollouts.svg",
+    "sha256": "1a842f2809db18c621b21814ba120e5f9e6ee4cf8d449e0550aca108082b53f1"
+  },
+  {
+    "bytes": 862011,
+    "path": "assets/paper/teaser.svg",
+    "sha256": "83d8ad3fedd6f154702ce136d590e9c60ffdcb609373751f71c6aa192a66f671"
+  },
+  {
+    "bytes": 388339,
+    "path": "assets/paper/world-prediction.svg",
+    "sha256": "6eff7cc03a0f6f3b429e2fda3b9c5b393678e3b3f1c0c4d3add65bd4b75ad49e"
+  },
+  {
+    "bytes": 17525411,
+    "path": "assets/real-robot/real_robot_main_3tasks_preview_v4_prompt_only.gif",
+    "sha256": "9b7db5eb7a317f0d2edcd07bdd42d2f591b04e2919fe201f6aafdbf9a3f5e2ff"
+  }
+]

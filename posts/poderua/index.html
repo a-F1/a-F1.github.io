@@ -701,13 +701,16 @@ h3, .sec-hd h3, .rp h3 { font-weight: 400 }
 .side-nav a em:empty { visibility: hidden }
 .hero3 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px }
 .hero3 .links .lg { display: inline-flex; flex-wrap: nowrap; gap: 8px }
-.hl { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px 8px 11px; border: 1px solid var(--rule2); border-radius: 10px;
+.hero-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px 8px 11px; border: 1px solid var(--rule2); border-radius: 10px;
   background: var(--card); font: 500 14px/1 var(--f-body); color: var(--fg); text-decoration: none; white-space: nowrap; transition: border-color .2s, box-shadow .2s, transform .2s }
-.hl svg { width: 16px; height: 16px; flex: none; color: var(--fg2) }
-a.hl:hover { border-color: var(--muted); box-shadow: var(--lift); transform: translateY(-1px) }
-.hl.off { cursor: default }
-.hl em { font: 500 11px/1 var(--f-body); font-style: normal; color: var(--muted); background: var(--paper2); border: 1px solid var(--rule); border-radius: 999px; padding: 3px 7px }
+.hero-link svg { width: 16px; height: 16px; flex: none; color: var(--fg2) }
+a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transform: translateY(-1px) }
+.hero-link.off { cursor: default }
+.hero-link em { font: 500 11px/1 var(--f-body); font-style: normal; color: var(--muted); background: var(--paper2); border: 1px solid var(--rule); border-radius: 999px; padding: 3px 7px }
 .hero3 .links + .lead { margin-top: 22px }
+.sc-dir { stroke: var(--fg2); stroke-width: 1.5; stroke-linecap: round; fill: none }
+.sc-dirh { fill: var(--fg2) }
+.sc-dirl { font-family: var(--f-body); font-size: 12.5px; font-weight: 600; fill: var(--fg2) }
 @media (max-width: 1279px) { .stage2 { grid-template-columns: minmax(0, 1fr) } .cells { max-height: 440px } }
 .k { font-weight: 600 }
 .h3-cv { background: radial-gradient(120% 95% at 50% 12%, #ECE5D9, #D6CDBD) }
@@ -736,7 +739,7 @@ a.hl:hover { border-color: var(--muted); box-shadow: var(--lift); transform: tra
             <p class="eyebrow">A 2B robot-use agent</p>
             <h1><span class="word">PodeRUA</span><span class="full"><b>Pointing</b> and <b class="t">Coding</b> Turn Small VLMs into Robot-Use Agents</span></h1>
             <p class="aff"><span>Michigan State University</span> <i aria-hidden="true">&middot;</i> <span>Cisco</span></p>
-            <div class="links"><span class="lg"><a class="hl" href="https://github.com/OPTML-Group/ResWAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg><span>Code</span></a><span class="hl off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7.5L19 7.5V21H7z"/><path d="M14.5 3v4.5H19M10 12h6M10 15.5h6"/></svg><span>Paper</span><em>Coming soon</em></span></span><span class="lg"><a class="hl" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg><span>Model</span></a><a class="hl" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg><span>Data</span></a></span></div>
+            <div class="links"><span class="lg"><a class="hero-link" href="https://github.com/OPTML-Group/ResWAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg><span>Code</span></a><span class="hero-link off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7.5L19 7.5V21H7z"/><path d="M14.5 3v4.5H19M10 12h6M10 15.5h6"/></svg><span>Paper</span><em>Coming soon</em></span></span><span class="lg"><a class="hero-link" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg><span>Model</span></a><a class="hero-link" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg><span>Data</span></a></span></div>
             <p class="lead">PodeRUA-2B runs a robot by pointing at pixels in its camera images and writing Python, with no frontier model (e.g., GPT, Claude), detector or skill library. Three questions, one chapter each:</p>
           </div>
           <figure class="h3-fig">
@@ -1718,7 +1721,7 @@ Object.keys(INFER).forEach(id => {
     const lx = v => m.l + pw * Math.log(v / X0) / Math.log(X1 / X0), ly = v => m.t + ph * (1 - Math.log(v / Y0) / Math.log(Y1 / Y0));
     host.textContent = ""; host.style.height = H + "px";
     const s = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
-      "aria-label": "Seconds per model call against model calls per successful episode. " + PTS.map(tip).join("; ") + "." }, host);
+      "aria-label": "Seconds per model call against model calls per successful episode. " + PTS.map(tip).join("; ") + ". Lower left is faster." }, host);
     [0.1, 0.2, 0.5, 1, 2].forEach(v => { const x = lx(v); el("line", { x1: x, x2: x, y1: m.t, y2: m.t + ph, class: "sc-grid" }, s);
       el("text", { x, y: m.t + ph + 16, "text-anchor": "middle", class: "sc-tk" }, s, String(v)); });
     [1, 2, 5, 10, 20, 40].forEach(v => { const y = ly(v); el("line", { x1: m.l, x2: m.l + pw, y1: y, y2: y, class: "sc-grid" }, s);
@@ -1727,6 +1730,10 @@ Object.keys(INFER).forEach(id => {
     el("polygon", { points: `${lx(X0)},${ly(1 / X0)} ${lx(1 / Y0)},${ly(Y0)} ${lx(X0)},${ly(Y0)}`, class: "sc-zone" }, s);
     el("line", { x1: lx(X0), y1: ly(1 / X0), x2: lx(1 / Y0), y2: ly(Y0), class: "sc-iso" }, s);
     el("text", { x: m.l + 9, y: m.t + ph - 10, class: "sc-zl" }, s, "Under 1 s per episode");
+    { const x1 = m.l + pw - (small ? 14 : 22), y1 = m.t + (small ? 16 : 22), d = small ? 40 : 54, x2 = x1 - d, y2 = y1 + d;
+      el("line", { x1, y1, x2: x2 + 6.4, y2: y2 - 6.4, class: "sc-dir" }, s);
+      el("polygon", { points: `${x2},${y2} ${x2 + 9.6},${y2 - 3.2} ${x2 + 3.2},${y2 - 9.6}`, class: "sc-dirh" }, s);
+      el("text", { x: x1 - 10, y: y1 + 4, "text-anchor": "end", class: "sc-dirl" }, s, "Faster"); }
     el("text", { x: m.l + pw / 2, y: H - 7, "text-anchor": "middle", class: "sc-at" }, s, "Seconds per model call");
     el("text", { x: 0, y: 0, "text-anchor": "middle", class: "sc-at", transform: `translate(${small ? 11 : 13},${(m.t + ph / 2).toFixed(1)}) rotate(-90)` }, s, "Calls per successful episode");
     PTS.forEach(p => {

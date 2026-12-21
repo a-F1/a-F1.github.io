@@ -721,7 +721,7 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
   <aside class="side">
     <a class="side-mark" href="#top">PodeRUA</a>
     <nav class="side-nav" aria-label="Chapters">
-      <a href="#model" data-sp="model"><em>1</em>Model</a>
+      <a href="#model" data-sp="model"><em>1</em>Agent</a>
       <div class="side-subs"><a href="#problem" data-sp="problem">Typical RUA vs PodeRUA</a><a href="#how" data-sp="how">How PodeRUA works</a><a href="#offsets" data-sp="offsets">Points and offsets</a></div>
       <a href="#data" data-sp="data"><em>2</em>Data</a>
       <a href="#inference" data-sp="inference"><em>3</em>Inference</a>
@@ -748,7 +748,7 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
           </figure>
         </div>
         <div class="qs">
-          <a class="q" href="#model"><span class="q-k"><em>1</em>Model</span><b>How can a small model run a robot like a frontier model, without a detector?</b><p>It points at pixels and writes each move in Python. Depth and a short offset turn the pixel into where the hand goes.</p><span class="q-go">Chapter 1</span></a>
+          <a class="q" href="#model"><span class="q-k"><em>1</em>Agent</span><b>How can a small model run a robot like a frontier model, without a detector?</b><p>It points at pixels and writes each move in Python. Depth and a short offset turn the pixel into where the hand goes.</p><span class="q-go">Chapter 1</span></a>
           <a class="q" href="#data"><span class="q-k"><em>2</em>Data</span><b>How can robot training data scale up without a frontier model writing it?</b><p>Synthesis engines write the code from templates, and each simulator rollout fills in the true pixels and offsets.</p><span class="q-go">Chapter 2</span></a>
           <a class="q" href="#inference"><span class="q-k"><em>3</em>Inference</span><b>How can a robot-use agent be sped up until it runs as fast as a VLA?</b><p>A smaller vocabulary and 8-bit weights make each pass cheaper. Drafts from code templates skip most passes.</p><span class="q-go">Chapter 3</span></a>
         </div>
@@ -758,7 +758,7 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
     <section class="ch" id="model">
       <div class="in">
         <header class="ch-hd">
-          <p class="ch-k"><em>Chapter 1</em>Model</p>
+          <p class="ch-k"><em>Chapter 1</em>Agent</p>
           <p class="ch-q">How can a small model run a robot like a frontier model, without a detector?</p>
           <h2>PodeRUA-2B points at pixels and writes every move itself.</h2>
           <p class="lead">A typical robot-use agent leans on three helpers: a frontier model writes the code, a detector finds each object, and a skill library moves the hand. PodeRUA-2B, a 2B vision&ndash;language model, does all three jobs itself. It finds an object by pointing at its pixel in a camera image; depth turns that pixel into a 3D point, and a short offset moves the point to where the hand must go.</p>

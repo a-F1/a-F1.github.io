@@ -711,6 +711,8 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
 .sc-dir { stroke: var(--fg2); stroke-width: 1.5; stroke-linecap: round; fill: none }
 .sc-dirh { fill: var(--fg2) }
 .sc-dirl { font-family: var(--f-body); font-size: 12.5px; font-weight: 600; fill: var(--fg2) }
+.sc-how { margin: 6px 0 14px; font-family: var(--f-body); font-size: 14.5px; line-height: 1.5; color: var(--fg2) }
+.sc-how .nw { white-space: nowrap }
 @media (max-width: 1279px) { .stage2 { grid-template-columns: minmax(0, 1fr) } .cells { max-height: 440px } }
 .k { font-weight: 600 }
 .h3-cv { background: radial-gradient(120% 95% at 50% 12%, #ECE5D9, #D6CDBD) }
@@ -910,10 +912,10 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
             so it spends less model time on an episode even though each of its calls takes longer than a VLA&rsquo;s.</p></div>
           <div class="spd two">
             <div><b>Seconds per model call</b><p>The time one call takes on one RTX A6000. A VLA or WAM call returns a short chunk of actions; a PodeRUA-2B call writes one cell.</p></div>
-            <div><b>Calls per successful episode</b><p>How many calls an episode that succeeds takes. The time next to each point is the two multiplied: model time per successful episode.</p></div>
+            <div><b>Calls per successful episode</b><p>How many calls an episode that succeeds takes.</p></div>
           </div>
           <div class="key"><span><i class="me"></i>PodeRUA-2B (ours)</span><span><i class="rua"></i>Robot-use agent (RUA)</span><span><i class="vla"></i>Vision-language-action model (VLA)</span><span><i class="wam"></i>World-action model (WAM)</span></div>
-          <div class="rp sc" id="infsc"><h3>Model time per successful episode <span class="rp-q"><span class="nw">LIBERO-PRO</span>, one RTX A6000</span></h3><div class="sc-plot"></div></div>
+          <div class="rp sc" id="infsc"><h3>Model time per successful episode <span class="rp-q"><span class="nw">LIBERO-PRO</span>, one RTX A6000</span></h3><p class="sc-how">The time next to each name is the two axes multiplied: seconds per model call &times; calls per successful episode.<br><span class="nw">For PodeRUA-2B: 0.23&nbsp;s &times; 3 calls &asymp; 0.7&nbsp;s.</span></p><div class="sc-plot"></div></div>
         </div>
       </div>
     </section>

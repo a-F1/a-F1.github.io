@@ -1776,12 +1776,12 @@ Object.keys(INFER).forEach(id => {
   if ("ResizeObserver" in window) new ResizeObserver(() => draw()).observe(host); else addEventListener("resize", draw);
 })();
 const RESULTS = [
-  { title: "RoboDojo", q: "w/o Open, success rate (%)", max: 30,
+  { title: "RoboDojo", q: "w/o Open, success rate (%)", max: 30,
     rows: [["PodeRUA-2B", "RUA · ours", 26.0, "rua me"], ["uni-robot-agent (DeepSeek-V4.1)", "RUA", 20.7, "rua"], ["RoboProbe (GPT-6 Astra)", "RUA", 20.4, "rua"],
            ["ResWAM", "WAM", 11.5, "wam"], ["π0.5", "VLA", 8.2, "vla"]] },
-  { title: "LIBERO-PRO", q: "success rate (%)", max: 100,
-    rows: [["PodeRUA-2B", "RUA · ours", 68.0, "rua me"], ["VPP2", "WAM", 49.7, "wam"], ["Guava", "RUA", 41.3, "rua"], ["π0.5", "VLA", 25.0, "vla"],
-           ["CaP-X (Gemini 3 Pro)", "RUA", 20.0, "rua"]] },
+  { title: "LIBERO-PRO", q: "w/o Long, success rate (%)", max: 100,
+    rows: [["PodeRUA-2B", "RUA · ours", 68.0, "rua me"], ["VPP2", "WAM", 51.5, "wam"], ["Guava", "RUA", 41.3, "rua"],
+           ["CaP-X (Gemini 3 Pro)", "RUA", 18.2, "rua"], ["π0.5", "VLA", 12.8, "vla"]] },
 ];
 (function () {
   const host = document.getElementById("res"); if (!host) return;

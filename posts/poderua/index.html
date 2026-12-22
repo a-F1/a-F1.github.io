@@ -713,6 +713,14 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
 .sc-dirl { font-family: var(--f-body); font-size: 12.5px; font-weight: 600; fill: var(--fg2) }
 .sc-how { margin: 6px 0 14px; font-family: var(--f-body); font-size: 14.5px; line-height: 1.5; color: var(--fg2) }
 .sc-how .nw { white-space: nowrap }
+.dx-code.dx-eng .dx-pg { position: static; visibility: inherit }
+.dx-code.dx-eng .dx-l { margin: 0 -14px; padding: 0 14px; transition: background .25s }
+.dx-code.dx-eng .dx-l.on { background: rgba(var(--pix-rgb),.14) }
+.dx-wr { z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--muted); font: 600 11px/1 var(--f-body); white-space: nowrap; transition: color .2s }
+.dx-wr svg { display: block; width: 26px; height: 12px }
+.dx-wr.on { color: var(--pix-ink) }
+.dx-port .dx-wr { flex-direction: row-reverse; gap: 6px }
+.dx-port .dx-wr svg { transform: rotate(90deg) }
 @media (max-width: 1279px) { .stage2 { grid-template-columns: minmax(0, 1fr) } .cells { max-height: 440px } }
 .k { font-weight: 600 }
 .h3-cv { background: radial-gradient(120% 95% at 50% 12%, #ECE5D9, #D6CDBD) }
@@ -850,8 +858,8 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
         <header class="ch-hd">
           <p class="ch-k"><em>Chapter 2</em>Data</p>
           <p class="ch-q">How can robot training data scale up without a frontier model writing it?</p>
-          <h2>Engines write the code.<br>No frontier model.<br>Easy to scale.</h2>
-          <p class="lead">Tasks where the hand moves the same way share one synthesis engine. The engine writes the Python cells the model will learn to write, with the pixel and the offset left open, and each simulator rollout fills them in from the true object poses. Generating more data needs no calls to a frontier model (e.g., GPT, Claude), so the data is easy to scale.</p>
+          <h2>Code that writes code.<br>No frontier model.<br>Easy to scale.</h2>
+          <p class="lead">A synthesis engine is a short Python program, shared by tasks where the hand moves the same way. It writes the Python cells the model will learn to write, with the pixel and the offset left open. Each simulator rollout fills them in from the true object poses and keeps the episode only if the task succeeds. Generating more data needs no calls to a frontier model (e.g., GPT, Claude), so the data is easy to scale.</p>
         </header>
         <div class="dx" id="dx">
       <div class="dx-stage" id="dxStage" role="img" aria-label="Animation: the RoboDojo task images gather into synthesis engines; the view zooms into the pick and place engine, whose template leaves the pixel and the offset open; a stack blocks rollout in the simulator fills in the numbers and runs it turn by turn; the episode is then cut into training samples, one per turn.">
@@ -1433,6 +1441,8 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
     const stage = document.getElementById("dxStage"), world = document.getElementById("dxWorld"), playBtn = document.getElementById("dxPlay");
     const stepLis = [...root.querySelectorAll(".dx-steps li")], stepBars = stepLis.map(li => li.querySelector("i"));
     const D = 30, CH = [0, 3, 8, 12, 22.5, D], STILL = [2.6, 7.6, 11.4, 21.9, D];
+    const EX = 2.5, HOLD0 = 12.0, Dn = D + EX, W = tn => tn < HOLD0 ? tn : tn < HOLD0 + EX ? HOLD0 - 1e-3 : tn - EX;
+    const CHn = [0, 3, 8, 12 + EX, 22.5 + EX, Dn], STILLn = [2.6, 7.6, 14.0, 21.9 + EX, Dn];
     const EYE = ["Tasks", "Synthesis engines", "Inside one engine", "Rollout in the simulator", "Cut into turns"];
     const cl = (x, a, b) => x < a ? a : x > b ? b : x, sg = (t, a, b) => cl((t - a) / (b - a), 0, 1);
     const io = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2, out = p => 1 - Math.pow(1 - p, 3);
@@ -1490,6 +1500,14 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
     const PAGES = [TPL.map(l => hl(l).replace(/⟦([uvxyz])([abcd])⟧/g, hole)), ...T.slice(1).map(tr => fmt(tr.cell).map(hl))];
     bd.innerHTML = PAGES.map(p => `<div class="dx-pg">${p.map(l => `<span class="dx-l">${l}</span>`).join("")}</div>`).join("");
     const pgs = [...bd.children], lines0 = [...pgs[0].children], HOLES = [0, 1, 2, 3].map(k => [...pgs[0].querySelectorAll(`.dx-hole[data-k="${k}"]`)]);
+    const ENG = [`for var in ("src_0", "dst_0"):`, `    w(f"_p = robo.deproject('cam_head', u=⟦u⟧, v=⟦v⟧, …)")`,
+      `    w(f"{var} = [_p[0] + ⟦x⟧, _p[1] + ⟦y⟧, _p[2] + ⟦z⟧]")`, `w("robo.move_ee([src_0[0], src_0[1], src_0[2] + 0.10],")`,
+      `w("             grip=False, max_steps=60)")`];
+    const SRC = [1, 1, 2, 1, 1, 2, 3, 4];
+    const eng = mk("dx-code dx-eng", `<div class="dx-hd"><span class="dx-tt">Engine code</span><span class="dx-sb">Python · each w(…) writes one line of the template</span></div>`
+      + `<div class="dx-bd"><div class="dx-pg">${ENG.map(l => `<span class="dx-l">${hl(l).replace(/⟦([uvxyz])⟧/g, (m, a) => `<i class="dx-hole${"xyz".includes(a) ? " t" : ""}"><span class="dx-ph">${PH[a]}</span></i>`)}</span>`).join("")}</div></div>`);
+    const engLines = [...eng.querySelectorAll(".dx-l")];
+    const wr = mk("dx-wr", `<span>writes</span><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M1 6h21M17 1.5l5 4.5-5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
     const sD = a => a.map(x => f4(x).replace("-", "\u2212")).join(", ");
     const flies = [`u=${gS.u}, v=${gS.w}`, `\u03b4 ${sD(gS.d)}`, `u=${gD.u}, v=${gD.w}`, `\u03b4 ${sD(gD.d)}`].map((s, k) => mk("dx-fly" + (k % 2 ? " t" : ""), esc(s)));
     const SC = T.map((tr, k) => mk("dx-sc", `<div class="dx-h"><span>Sample ${k + 1}</span><em>trained on</em></div>
@@ -1512,7 +1530,8 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
       L.eye = port ? [16, 22] : [26, 26];
       L.head = port ? [16, 44] : [26, 48];
       L.row = port ? { x: 37, y: 128, dx: 48, s: .58 } : { x: 50, y: 138, dx: 56, s: .66 };
-      L.codeW = port ? 444 : 428; L.tpl3 = port ? [8, 172] : [(W - 428) / 2, 184];
+      L.codeW = port ? 444 : 428; L.tpl3 = port ? [8, 352] : [466, 184];
+      L.ecdW = port ? 444 : 420; L.ecd = port ? [8, 172] : [8, 184];
       L.sim = port ? { x: 8, y: 48, w: 444, h: 280, hs: 236, ws: 114, wx: 287 } : { x: 20, y: 52, w: 428, h: 316, hs: 272, ws: 132, wx: 288 };
       L.tpl4 = port ? [8, 338] : [460, 52];
       const S = L.sim; L.sb = [S.x + 8 + 224 * S.hs / 448, S.y + 36 + 205 * S.hs / 448, 330 * S.hs / 448 / 72];
@@ -1532,6 +1551,7 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
     function measure() {
       pgs.forEach((p, i) => { PGH[i] = p.offsetHeight; });
       L.chip0 = chips[FOCUS].offsetWidth;
+      L.ecdH = eng.offsetHeight; if (L.port) L.tpl3 = [8, L.ecd[1] + L.ecdH + 44];
     }
     function layout() {
       const cw = stage.clientWidth || 900, port = cw < 640;
@@ -1540,7 +1560,7 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
       Object.assign(world.style, { width: L.W + "px", height: L.H + "px", transform: `scale(${sc})` });
       stage.style.height = (L.H * sc).toFixed(1) + "px";
       const S = L.sim;
-      code.style.width = L.codeW + "px"; Object.assign(sim.style, { width: S.w + "px", height: S.h + "px" });
+      code.style.width = L.codeW + "px"; eng.style.width = L.ecdW + "px"; Object.assign(sim.style, { width: S.w + "px", height: S.h + "px" });
       Object.assign(hv.style, { left: "8px", top: "36px", width: S.hs + "px", height: S.hs + "px" });
       wvs.forEach((w, i) => Object.assign(w.style, { left: S.wx + "px", top: (36 + i * (S.ws + 8)) + "px", width: S.ws + "px", height: S.ws + "px" }));
       [gS, gD].forEach((g, i) => { const x = g.u * S.hs / 448 + "px", y = g.w * S.hs / 448 + "px"; Object.assign(mks[i].style, { left: x, top: y }); Object.assign(boxes[i].style, { left: x, top: y }); });
@@ -1554,8 +1574,8 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
       return [E.x + Math.sin(ar) * L.fanR, E.y + .9 * L.fanR - Math.cos(ar) * L.fanR, a]; };
     const wpos = e => { const r = e.getBoundingClientRect(), w = world.getBoundingClientRect(); return [(r.left + r.width / 2 - w.left) / sc, (r.top + r.height / 2 - w.top) / sc]; };
     let curCh = -1, pulseOn = null;
-    function render(t) {
-      const F = L.eng[FOCUS], z = io(sg(t, 8.0, 9.4)), zo = 1 + 1.6 * z;
+    function render(tn) {
+      const t = W(tn), F = L.eng[FOCUS], z = io(sg(t, 8.0, 9.4)), zo = 1 + 1.6 * z;
       for (const c of CARDS) {
         const [sx, sy] = L.slot[c.ord], tp = .05 + c.ord * .03, pp = sg(t, tp, tp + .5);
         let x = sx + c.jx * L.jit, y = sy + c.jy * L.jit + Math.sin(t * 1.7 + c.ph) * 3 * (1 - sg(t, 3.1, 3.6)), r = c.rot, s = L.scS * lerp(.35, 1, back(pp)), o = sg(t, tp, tp + .2);
@@ -1584,15 +1604,15 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
         pc(chips[i], x, y, s, 0, o); pc(glows[i], gx, gy, gs, 0, go);
         pc(rings[i], E.x, E.y - 6, lerp(.5, 2.1, out(rp)), 0, rp > 0 && rp < 1 && z === 0 ? .75 * (1 - rp) : 0);
       });
-      const ci = t >= CH[4] ? 4 : t >= CH[3] ? 3 : t >= CH[2] ? 2 : t >= CH[1] ? 1 : 0;
+      const ci = tn >= CHn[4] ? 4 : tn >= CHn[3] ? 3 : tn >= CHn[2] ? 2 : tn >= CHn[1] ? 1 : 0;
       if (ci !== curCh) { curCh = ci; stepLis.forEach((li, i) => { li.classList.toggle("on", i === ci); li.querySelector("button").setAttribute("aria-current", i === ci ? "step" : "false"); }); txt(eye, EYE[ci]); }
-      pt(eye, L.eye[0], L.eye[1], 1, sg(t, CH[ci] + .05, CH[ci] + .45) * (1 - (ci < 4 ? sg(t, CH[ci + 1] - .25, CH[ci + 1]) : 0)));
-      stepBars.forEach((b, i) => { const v = i < ci ? 1 : i > ci ? 0 : sg(t, CH[i], CH[i + 1]); if (b._p !== v) { b._p = v; b.style.transform = `scaleX(${v.toFixed(3)})`; } });
+      pt(eye, L.eye[0], L.eye[1], 1, sg(tn, CHn[ci] + .05, CHn[ci] + .45) * (1 - (ci < 4 ? sg(tn, CHn[ci + 1] - .25, CHn[ci + 1]) : 0)));
+      stepBars.forEach((b, i) => { const v = i < ci ? 1 : i > ci ? 0 : sg(tn, CHn[i], CHn[i + 1]); if (b._p !== v) { b._p = v; b.style.transform = `scaleX(${v.toFixed(3)})`; } });
       { const p = out(sg(t, 8.9, 9.5)), q = sg(t, 12.0, 12.4); pt(head, L.head[0], L.head[1] + 10 * (1 - p) - 12 * q, 1, p * (1 - q)); }
-      { const p3 = out(sg(t, 9.3, 9.8)), m = io(sg(t, 12.1, 12.9)), q = sg(t, 22.5, 23.0);
+      { const p3 = out(sg(tn, 9.6, 10.0)), m = io(sg(t, 12.1, 12.9)), q = sg(t, 22.5, 23.0);
         pt(code, lerp(L.tpl3[0], L.tpl4[0], m), lerp(L.tpl3[1], L.tpl4[1], m) + 14 * (1 - p3) - 24 * io(q), 1, p3 * (1 - q));
         if (p3 > 0 && q < 1) {
-          lines0.forEach((ln, i) => { const lp = sg(t, 9.45 + i * .09, 9.75 + i * .09); if (ln._p !== lp) { ln._p = lp; ln.style.opacity = lp.toFixed(3); ln.style.transform = `translateX(${(-10 * (1 - lp)).toFixed(1)}px)`; } });
+          lines0.forEach((ln, i) => { const lp = sg(tn, 10.1 + i * .3, 10.35 + i * .3); if (ln._p !== lp) { ln._p = lp; ln.style.opacity = lp.toFixed(3); ln.style.transform = `translateX(${(-10 * (1 - lp)).toFixed(1)}px)`; } });
           HOLES.forEach((hs, k) => { const on = t >= FL[k][1], hit = on && t < FL[k][1] + .45; hs.forEach(h => { if (h._on !== on) { h._on = on; h.classList.toggle("on", on); } if (h._hit !== hit) { h._hit = hit; h.classList.toggle("hit", hit); } }); });
           let pg = 0; for (let k = 1; k < NT; k++) if (t >= TK(k) - .1) pg = k;
           const pp = pg ? sg(t, TK(pg) - .1, TK(pg) + .12) : 1;
@@ -1601,8 +1621,15 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
           const title = t < 16 ? ["Template", "turn above the object · head camera"] : [`Turn ${pg + 1} cell`, KIND(pg ? T[pg].cell : T[0].cell)];
           txt(cTT, title[0]); txt(cSB, title[1]);
         }
-        const pu = t >= 10.3 && t < 16; if (pulseOn !== pu) { pulseOn = pu; root.classList.toggle("dx-pulse", pu); }
+        const pu = tn >= 12.6 && t < 16; if (pulseOn !== pu) { pulseOn = pu; root.classList.toggle("dx-pulse", pu); }
       }
+      { const pe = out(sg(tn, 9.3, 9.8)), qe = sg(t, 12.0, 12.4), ex = L.ecd[0], ey = L.ecd[1], H = L.ecdH || 110;
+        pt(eng, ex, ey + 14 * (1 - pe) - 12 * qe, 1, pe * (1 - qe));
+        let on = -1; for (let i = 0; i < SRC.length; i++) if (tn >= 10.1 + i * .3 && tn < 10.4 + i * .3) on = SRC[i];
+        engLines.forEach((ln, i) => { const v = i === on || (i === 0 && on > 0 && on < 3); if (ln._on !== v) { ln._on = v; ln.classList.toggle("on", v); } });
+        const pw = out(sg(tn, 9.6, 10.0)) * (1 - qe);
+        if (L.port) pc(wr, ex + L.ecdW / 2, ey + H + 22, 1, 0, pw); else pc(wr, (ex + L.ecdW + L.tpl3[0]) / 2, ey + H / 2, 1, 0, pw);
+        const wb = on >= 0; if (wr._b !== wb) { wr._b = wb; wr.classList.toggle("on", wb); } }
       { const S = L.sim, p = io(sg(t, 12.2, 12.9)), q = sg(t, 22.5, 23.0);
         pt(sim, S.x - 30 * (1 - p), S.y - 24 * io(q), 1, p * (1 - q));
         if (p > 0 && q < 1) {
@@ -1651,20 +1678,20 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
       SC.forEach((e, k) => { const a = 25.3 + k * .12, p = out(sg(t, a, a + .45)); pt(e, L.card5.left[k], L.card5.top[k], lerp(.94, 1, p), p); });
     }
     const HOLD = 4, FADE = .7;
-    let t = reduce ? D : 0, playing = false, last = 0, raf = 0, hold = 0, inView = false, userPaused = false;
-    function setBtn() { const st = playing ? "pause" : t >= D ? "replay" : "play"; playBtn.dataset.st = st; playBtn.setAttribute("aria-label", st === "pause" ? "Pause" : st === "replay" ? "Replay" : "Play"); }
+    let t = reduce ? Dn : 0, playing = false, last = 0, raf = 0, hold = 0, inView = false, userPaused = false;
+    function setBtn() { const st = playing ? "pause" : t >= Dn ? "replay" : "play"; playBtn.dataset.st = st; playBtn.setAttribute("aria-label", st === "pause" ? "Pause" : st === "replay" ? "Replay" : "Play"); }
     function tick(now) {
       if (!playing) return;
       const dt = Math.min(.05, (now - last) / 1000); last = now;
-      if (t >= D) { hold += dt; if (hold >= HOLD) { hold = 0; t = 0; } } else t = Math.min(D, t + dt);
-      world.style.opacity = t >= D && hold > HOLD - FADE ? String(Math.max(0, (HOLD - hold) / FADE)) : "";
+      if (t >= Dn) { hold += dt; if (hold >= HOLD) { hold = 0; t = 0; } } else t = Math.min(Dn, t + dt);
+      world.style.opacity = t >= Dn && hold > HOLD - FADE ? String(Math.max(0, (HOLD - hold) / FADE)) : "";
       render(t); raf = requestAnimationFrame(tick);
     }
-    function play(from) { if (from != null) t = from; else if (t >= D) t = 0; hold = 0; world.style.opacity = ""; playing = true; last = performance.now(); setBtn(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
+    function play(from) { if (from != null) t = from; else if (t >= Dn) t = 0; hold = 0; world.style.opacity = ""; playing = true; last = performance.now(); setBtn(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
     function pause() { playing = false; cancelAnimationFrame(raf); setBtn(); }
     playBtn.addEventListener("click", () => { if (playing) { pause(); userPaused = true; } else { userPaused = false; play(); } });
     stepLis.forEach((li, i) => li.querySelector("button").addEventListener("click", () => {
-      if (reduce) { t = STILL[i]; render(t); setBtn(); } else { userPaused = false; play(CH[i] + .001); } }));
+      if (reduce) { t = STILLn[i]; render(t); setBtn(); } else { userPaused = false; play(CHn[i] + .001); } }));
     if (reduce) playBtn.hidden = true;
     else if ("IntersectionObserver" in window) new IntersectionObserver(es => { const r = es[es.length - 1].intersectionRatio;
       if (r >= .35 && !inView) { inView = true; if (!userPaused) play(); }

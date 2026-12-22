@@ -932,7 +932,7 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
         <header class="ch-hd">
           <p class="ch-k"><em>Chapter 4</em>Results</p>
           <h2>A 2B model, competitive with frontier-model agents.</h2>
-          <p class="lead">One PodeRUA-2B checkpoint, trained on simulator-generated episodes of RoboDojo and LIBERO tasks, with no frontier model or detector.</p>
+          <p class="lead">PodeRUA-2B is trained on simulator-generated episodes of RoboDojo and LIBERO tasks, with no frontier model or detector.</p>
         </header>
         <section class="trn" aria-labelledby="trnH">
           <h3 id="trnH">Training setup</h3>
@@ -940,8 +940,8 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
             <div><dt>Base model</dt><dd>RynnBrain1.1-2B</dd></div>
             <div><dt>LoRA</dt><dd>Rank 64, &alpha; 128, dropout 0.05, BF16</dd></div>
             <div><dt>Data</dt><dd>4,920 simulator episodes, about 40K turns: 2,400 from LIBERO and 2,520 from RoboDojo</dd></div>
-            <div><dt>Mixed training</dt><dd>LIBERO and RoboDojo episodes are mixed in one run; the same checkpoint gives every result below</dd></div>
-            <div><dt>Epochs</dt><dd>20 epochs (25,260 steps), batch size 32</dd></div>
+            <div><dt>Epochs</dt><dd>20 epochs (25,260 steps)</dd></div>
+            <div><dt>Batch size</dt><dd>32</dd></div>
             <div><dt>Learning rate</dt><dd>3&thinsp;&times;&thinsp;10<sup>&minus;4</sup>, cosine decay after a 5% warmup</dd></div>
           </dl>
         </section>

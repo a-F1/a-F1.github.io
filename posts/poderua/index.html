@@ -749,7 +749,6 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
             <p class="eyebrow">A 2B robot-use agent</p>
             <h1><span class="word">PodeRUA</span><span class="full"><b>Pointing</b> and <b class="t">Coding</b> Turn Small VLMs into Robot-Use Agents</span></h1>
             <p class="aff"><span>Michigan State University</span> <i aria-hidden="true">&middot;</i> <span>Cisco</span></p>
-            <div class="links"><span class="lg"><a class="hero-link" href="https://github.com/OPTML-Group/ResWAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg><span>Code</span></a><span class="hero-link off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7.5L19 7.5V21H7z"/><path d="M14.5 3v4.5H19M10 12h6M10 15.5h6"/></svg><span>Paper</span><em>Coming soon</em></span></span><span class="lg"><a class="hero-link" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg><span>Model</span></a><a class="hero-link" href="https://huggingface.co/collections/OPTML-Group/poderua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg><span>Data</span></a></span></div>
             <p class="lead">PodeRUA-2B runs a robot by pointing at pixels in its camera images and writing Python, with no frontier model (e.g., GPT, Claude), detector or skill library. Three questions, one chapter each:</p>
           </div>
           <figure class="h3-fig">
@@ -759,7 +758,7 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
         </div>
         <div class="qs">
           <a class="q" href="#model"><span class="q-k"><em>1</em>Agent</span><b>How can a small model run a robot like a frontier model, without a detector?</b><p>It points at pixels and writes each move in Python. Depth and a short offset turn the pixel into where the hand goes.</p><span class="q-go">Chapter 1</span></a>
-          <a class="q" href="#data"><span class="q-k"><em>2</em>Data</span><b>How can robot training data scale up without a frontier model writing it?</b><p>Synthesis engines write the code from templates, and each simulator rollout fills in the true pixels and offsets.</p><span class="q-go">Chapter 2</span></a>
+          <a class="q" href="#data"><span class="q-k"><em>2</em>Data</span><b>How can robot training data scale up without a frontier model writing it?</b><p>Code engines write the code from templates, and each simulator rollout fills in the true pixels and offsets.</p><span class="q-go">Chapter 2</span></a>
           <a class="q" href="#inference"><span class="q-k"><em>3</em>Inference</span><b>How can a robot-use agent be sped up until it runs as fast as a VLA?</b><p>A smaller vocabulary and 8-bit weights make each pass cheaper. Drafts from code templates skip most passes.</p><span class="q-go">Chapter 3</span></a>
         </div>
       </div>
@@ -859,10 +858,10 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
           <p class="ch-k"><em>Chapter 2</em>Data</p>
           <p class="ch-q">How can robot training data scale up without a frontier model writing it?</p>
           <h2>Code that writes code.<br>No frontier model.<br>Easy to scale.</h2>
-          <p class="lead">A synthesis engine is a short Python program, shared by tasks where the hand moves the same way. It writes the Python cells the model will learn to write, with the pixel and the offset left open. Each simulator rollout fills them in from the true object poses and keeps the episode only if the task succeeds. Generating more data needs no calls to a frontier model (e.g., GPT, Claude), so the data is easy to scale.</p>
+          <p class="lead">A code engine is a short Python program, shared by tasks where the hand moves the same way. It writes the Python cells the model will learn to write, with the pixel and the offset left open. Each simulator rollout fills them in from the true object poses and keeps the episode only if the task succeeds. Generating more data needs no calls to a frontier model (e.g., GPT, Claude), so the data is easy to scale.</p>
         </header>
         <div class="dx" id="dx">
-      <div class="dx-stage" id="dxStage" role="img" aria-label="Animation: the RoboDojo task images gather into synthesis engines; the view zooms into the pick and place engine, whose template leaves the pixel and the offset open; a stack blocks rollout in the simulator fills in the numbers and runs it turn by turn; the episode is then cut into training samples, one per turn.">
+      <div class="dx-stage" id="dxStage" role="img" aria-label="Animation: the RoboDojo task images gather into code engines; the view zooms into the pick and place code engine, whose Python code writes a template that leaves the pixel and the offset open; a stack blocks rollout in the simulator fills in the numbers and runs it turn by turn; the episode is then cut into training samples, one per turn.">
         <div class="dx-world" id="dxWorld"></div>
         <button class="dx-play" id="dxPlay" type="button" aria-label="Play" data-st="play">
           <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.6 8z" fill="currentColor"/></svg>
@@ -872,8 +871,8 @@ a.hero-link:hover { border-color: var(--muted); box-shadow: var(--lift); transfo
       </div>
       <ol class="dx-steps" id="dxSteps">
         <li><button type="button"><i aria-hidden="true"></i><b><em>1</em>Tasks</b><span>Every task has its own scene, objects and goal.</span></button></li>
-        <li><button type="button"><i aria-hidden="true"></i><b><em>2</em>Engines</b><span>Tasks where the hand moves the same way share one synthesis engine.</span></button></li>
-        <li><button type="button"><i aria-hidden="true"></i><b><em>3</em>Template</b><span>An engine writes the cells the model will write, with the pixel and the offset left open.</span></button></li>
+        <li><button type="button"><i aria-hidden="true"></i><b><em>2</em>Engines</b><span>Tasks where the hand moves the same way share one code engine.</span></button></li>
+        <li><button type="button"><i aria-hidden="true"></i><b><em>3</em>Template</b><span>A code engine writes the cells the model will write, with the pixel and the offset left open.</span></button></li>
         <li><button type="button"><i aria-hidden="true"></i><b><em>4</em>Rollout</b><span>Each rollout samples a new layout. The simulator knows every object's true pose, fills in the numbers and runs the cells turn by turn.</span></button></li>
         <li><button type="button"><i aria-hidden="true"></i><b><em>5</em>Turns</b><span>The episode is cut into turns. Each turn is one sample: the history and that turn's images in, the next cell out.</span></button></li>
       </ol>
@@ -1443,7 +1442,7 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
     const D = 30, CH = [0, 3, 8, 12, 22.5, D], STILL = [2.6, 7.6, 11.4, 21.9, D];
     const EX = 2.5, HOLD0 = 12.0, Dn = D + EX, W = tn => tn < HOLD0 ? tn : tn < HOLD0 + EX ? HOLD0 - 1e-3 : tn - EX;
     const CHn = [0, 3, 8, 12 + EX, 22.5 + EX, Dn], STILLn = [2.6, 7.6, 14.0, 21.9 + EX, Dn];
-    const EYE = ["Tasks", "Synthesis engines", "Inside one engine", "Rollout in the simulator", "Cut into turns"];
+    const EYE = ["Tasks", "Code engines", "Inside one code engine", "Rollout in the simulator", "Cut into turns"];
     const cl = (x, a, b) => x < a ? a : x > b ? b : x, sg = (t, a, b) => cl((t - a) / (b - a), 0, 1);
     const io = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2, out = p => 1 - Math.pow(1 - p, 3);
     const back = p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
@@ -1480,7 +1479,7 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
     const SB = CARDS.find(c => c.task === "stack_blocks");
     const chips = G.map(g => mk("dx-chip", `<span>${esc(g.name)}</span>`));
     const eye = mk("dx-eye");
-    const head = mk("dx-head", `<b>${esc(G[FOCUS].name)} engine</b><span>one template for each kind of turn</span>`);
+    const head = mk("dx-head", `<b>${esc(G[FOCUS].name)} code engine</b><span>one template for each kind of turn</span>`);
     const sim = mk("dx-sim", `<div class="dx-bar"><i></i><i></i><i></i><span class="dx-tt">stack blocks</span><span class="dx-st"></span></div>
       <div class="dx-hv"><img class="a" alt=""><img class="b" alt=""><div class="dx-scan"></div><div class="dx-box"></div><div class="dx-box"></div>
         <div class="dx-mk"><span class="dx-lb">src_0 (${gS.u}, ${gS.w})</span></div><div class="dx-mk"><span class="dx-lb">dst_0 (${gD.u}, ${gD.w})</span></div>
@@ -1504,7 +1503,7 @@ const SYN = {"groups":[{"id":"C1","name":"Pick & place","tasks":[["stack_blocks"
       `    w(f"{var} = [_p[0] + ⟦x⟧, _p[1] + ⟦y⟧, _p[2] + ⟦z⟧]")`, `w("robo.move_ee([src_0[0], src_0[1], src_0[2] + 0.10],")`,
       `w("             grip=False, max_steps=60)")`];
     const SRC = [1, 1, 2, 1, 1, 2, 3, 4];
-    const eng = mk("dx-code dx-eng", `<div class="dx-hd"><span class="dx-tt">Engine code</span><span class="dx-sb">Python · each w(…) writes one line of the template</span></div>`
+    const eng = mk("dx-code dx-eng", `<div class="dx-hd"><span class="dx-tt">Code engine</span><span class="dx-sb">Python · each w(…) writes one line of the template</span></div>`
       + `<div class="dx-bd"><div class="dx-pg">${ENG.map(l => `<span class="dx-l">${hl(l).replace(/⟦([uvxyz])⟧/g, (m, a) => `<i class="dx-hole${"xyz".includes(a) ? " t" : ""}"><span class="dx-ph">${PH[a]}</span></i>`)}</span>`).join("")}</div></div>`);
     const engLines = [...eng.querySelectorAll(".dx-l")];
     const wr = mk("dx-wr", `<span>writes</span><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M1 6h21M17 1.5l5 4.5-5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
